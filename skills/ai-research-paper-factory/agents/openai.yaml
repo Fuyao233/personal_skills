@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI Research Paper Factory"
+  short_description: "Turn AI/CS research ideas into paper plans"
+  default_prompt: "Use $ai-research-paper-factory to turn this AI research idea into a publishable paper plan."
